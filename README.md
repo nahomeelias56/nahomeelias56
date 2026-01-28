@@ -1,4 +1,6 @@
-## Hi there 👋
+# 👋 Hi, I'm Nahome Elias
+# 👀 I'm interested in cybersecurity specifaclly IAM 
+# 📫 my email is nahomeelias56@gmail.com
 
 <!--
 **nahomeelias56/nahomeelias56** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
